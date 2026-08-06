@@ -1,0 +1,428 @@
+[
+  {
+    "id": "PROC-2026-001",
+    "estado_proceso": "Activo",
+    "fecha_cierre": "2026-09-30",
+    "motivo_cierre": null,
+    "titulo_licitacion": "INVITACIÓN PÚBLICA PROCESO DE MÍNIMA CUANTÍA No. 067-00-A-COFAC-CEGOT-2026",
+    "entidad_licitante": "FUERZA AEROESPACIAL COLOMBIANA",
+    "cuantia_estimada_cop": 51091418.0,
+    "score_viabilidad_go_nogo": 95,
+    "resumen_ejecutivo": "La invitación pública No. 067-00-A-COFAC-CEGOT-2026 de la Fuerza Aeroespacial Colombiana busca la renovación de licencias Bentley MicroStation CONNECT Edition e iTwin Capture Modeler. El valor estimado asciende a $51,091,418 COP. Este proceso está limitado a MiPymes y requiere experiencia en contratos similares con un valor igual o superior al presupuesto oficial, además de un certificado de partner autorizado de Bentley. La viabilidad para INGENIERÍA ASISTIDA POR COMPUTADOR S.A.S. (IAC S.A.S.) es muy alta, con un score_viabilidad_go_nogo de 95/100. Nuestra empresa cumple ampliamente con los requisitos de experiencia técnica, dado que hemos ejecutado proyectos significativamente mayores ($2.8B y $1.9B COP) con objetos contractuales directamente relacionados con licenciamiento e implementación de software Bentley. Financieramente, no se exigen indicadores específicos y nuestra empresa cuenta con una sólida posición, lo que asegura el cumplimiento. La acreditación como partner autorizado de Bentley es un requisito clave que se considera factible por nuestra especialización. Se han identificado algunas inconsistencias en el pliego, como la referencia a \"sacos terreros\" en la descripción de la experiencia, que serán abordadas en una carta de observaciones formal, sin afectar nuestra capacidad para cumplir con el objeto principal.",
+    "requisitos": [
+      {
+        "id": "REQ-001",
+        "categoria": "Legal",
+        "descripcion": "Verificación de no estar incurso en inhabilidades e incompatibilidades o prohibiciones para participar en procesos públicos ni celebrar contratos con entidades estatales.",
+        "estado": null,
+        "referencia_pliego": "Página 1, Numeral 3",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-002",
+        "categoria": "Legal",
+        "descripcion": "Documentos otorgados en castellano y traducciones oficiales de documentos en lengua extranjera.",
+        "estado": null,
+        "referencia_pliego": "Página 2, Numeral 4",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Los documentos en lengua extranjera deben ser traducidos al castellano y presentarse junto con su original.",
+          "La traducción oficial debe cumplir el trámite de apostilla o consularización para el momento de aceptación de la oferta."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-003",
+        "categoria": "Legal",
+        "descripcion": "Documentos públicos otorgados en el exterior.",
+        "estado": null,
+        "referencia_pliego": "Página 3, Numeral 5",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Presentar con la Oferta sin necesidad de legalización según Convención sobre abolición de requisito de legalización y Ley 1564 de 2012.",
+          "Para el momento de la Adjudicación, presentar documentos legalizados conforme a la normativa aplicable."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-004",
+        "categoria": "Legal",
+        "descripcion": "Acreditación de la condición de MiPyme.",
+        "estado": null,
+        "referencia_pliego": "Página 4, Numeral 7",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Cumplir con lo establecido en el artículo 2.2.1.2.4.2.4 del Decreto 1082 de 2015 modificado por el Decreto 1860 de 2021.",
+          "Debe ser allegado junto con la oferta (no subsanable ni requerible)."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-005",
+        "categoria": "Legal",
+        "descripcion": "Documentación para estudio de seguridad del personal asignado (post-adjudicación).",
+        "estado": null,
+        "referencia_pliego": "Página 6, Numeral 11",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Presentar la totalidad de la documentación una vez adjudicado el contrato, si es requerido por la Entidad.",
+          "El MINISTERIO se reserva el derecho de no aceptar la vinculación de personas que no aprueben los estudios de seguridad."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-006",
+        "categoria": "Legal",
+        "descripcion": "Manifestación y justificación de información reservada.",
+        "estado": null,
+        "referencia_pliego": "Página 7, Numeral 17",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Manifestar con absoluta claridad y precisión en la oferta qué información tiene carácter reservado y la disposición legal que lo ampara.",
+          "Adjuntar la justificación correspondiente al momento de presentar la propuesta."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-007",
+        "categoria": "Legal",
+        "descripcion": "Acreditación de pago al Sistema de Seguridad Social Integral y Parafiscales.",
+        "estado": null,
+        "referencia_pliego": "Página 9, Numeral 3, Nota b",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Acreditar estar al día en los pagos de los últimos seis (06) meses, por parte del revisor fiscal o representante legal (según aplique), para la realización de pagos."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-008",
+        "categoria": "Legal",
+        "descripcion": "Certificación de exención de aportes al SENA e ICBF.",
+        "estado": null,
+        "referencia_pliego": "Página 9, Numeral 3, Nota c",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Presentar certificación bajo gravedad de juramento en caso de exención de aportes según Artículo 114-1 del Estatuto Tributario."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-009",
+        "categoria": "Legal",
+        "descripcion": "Cuestionario de requisitos habilitantes jurídicos de la plataforma SECOP II.",
+        "estado": null,
+        "referencia_pliego": "Página 13, Literal A",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-010",
+        "categoria": "Legal",
+        "descripcion": "Documento de asociación del contrato.",
+        "estado": null,
+        "referencia_pliego": "Página 14, Numeral 2",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Presentar el documento de asociación del contrato en caso de acreditar experiencia adquirida en modalidades asociativas (Consorcio, Unión Temporal o Promesa de Sociedad Futura)."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-011",
+        "categoria": "Legal",
+        "descripcion": "Registro Único Tributario (RUT).",
+        "estado": null,
+        "referencia_pliego": "Página 16, Otros: Documentos económicos",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Presentar fotocopia del RUT con fecha de generación no mayor a 30 días calendario anteriores a la fecha de cierre del proceso.",
+          "Para proponente plural, presentar por integrante junto con la oferta.",
+          "Una vez notificada la adjudicación, inscribirse ante la DIAN y presentar documento a la Entidad."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-012",
+        "categoria": "Legal",
+        "descripcion": "Propuesta completa con toda la información y documentos necesarios para la comparación objetiva.",
+        "estado": null,
+        "referencia_pliego": "Página 19, Causal de rechazo 5",
+        "observacion_rag": "La omisión de información o documentos necesarios para la comparación objetiva o el incumplimiento de requisitos no subsanados son causales de rechazo.",
+        "completado": false,
+        "subtareas": [],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-013",
+        "categoria": "Legal",
+        "descripcion": "Coherencia en la identidad del proponente.",
+        "estado": null,
+        "referencia_pliego": "Página 19, Causal de rechazo 9",
+        "observacion_rag": "La oferta presentada por un proponente distinto al que aparece en los documentos soporte o anexos será causal de rechazo.",
+        "completado": false,
+        "subtareas": [],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-014",
+        "categoria": "Legal",
+        "descripcion": "Objeto social del proponente que permita ejecutar el contrato.",
+        "estado": null,
+        "referencia_pliego": "Página 20, Causal de rechazo 17",
+        "observacion_rag": "El objeto social del proponente (o sus integrantes si es plural) debe permitir ejecutar el objeto del contrato, de lo contrario será causal de rechazo.",
+        "completado": false,
+        "subtareas": [],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-015",
+        "categoria": "Legal",
+        "descripcion": "Autorización del órgano social para el representante legal.",
+        "estado": null,
+        "referencia_pliego": "Página 20, Causal de rechazo 18",
+        "observacion_rag": "Si el representante legal tiene limitaciones o no cuenta con autorización suficiente del órgano social para comprometer a la sociedad, será causal de rechazo.",
+        "completado": false,
+        "subtareas": [],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-016",
+        "categoria": "Técnica",
+        "descripcion": "Acreditación de experiencia general en contratos.",
+        "estado": null,
+        "referencia_pliego": "Página 13, Literal B.1",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Acreditar con máximo dos (02) contratos.",
+          "La sumatoria de los valores de los contratos debe ser igual o superior al presupuesto oficial de esta contratación ($51,091,418 COP).",
+          "Los contratos deben tener un objeto similar al del presente proceso (renovación de licencias de software de análisis de evidencia digital)."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-017",
+        "categoria": "Técnica",
+        "descripcion": "Certificaciones o copias de contratos ejecutados para acreditar experiencia.",
+        "estado": null,
+        "referencia_pliego": "Página 13, Literal B.1",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Adjuntar un máximo de dos (02) certificaciones o copias de contratos ejecutados (públicos o privados).",
+          "Deben incluir: Nombre y firma de la persona natural/jurídica contratante, Fecha de expedición de la certificación, Nombre/razón social de la empresa contratista, NIT del Contratista, Número del contrato/Convenio, Objeto del Contrato, Cuantía del contrato/valor total, Nombre firma, cargo y teléfono de quien expide la certificación, Fecha de iniciación y Terminación del Contrato, Valor de adición al contrato (si aplica), Ficha Técnica y/o Especificaciones Técnicas de los elementos a certificar, Factura de Venta.",
+          "Las auto-certificaciones no son admitidas (Pág. 14, Nota 2).",
+          "La certificación puede ser reemplazada por copia del contrato y acta de recibo final/liquidación, siempre que contengan la información requerida (Pág. 14)."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-018",
+        "categoria": "Técnica",
+        "descripcion": "Certificado de Partner Autorizado de Bentley Systems.",
+        "estado": null,
+        "referencia_pliego": "Página 15, Numeral 4",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Presentar certificado o documento oficial emitido por Bentley Systems o un distribuidor autorizado.",
+          "Debe acreditar que el proponente es un partner autorizado del fabricante para la comercialización de las licencias y servicios correspondientes.",
+          "Debe estar vigente al momento de presentación de la oferta, firma del contrato y hasta el cumplimiento del plazo de ejecución.",
+          "Debe incluir referencia explícita a las licencias de software objeto de este proceso contractual."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-019",
+        "categoria": "Técnica",
+        "descripcion": "Certificaciones de experiencia específica en suministro/renovación de licencias de software.",
+        "estado": null,
+        "referencia_pliego": "Página 15, Numeral 4",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Aportar certificaciones que acrediten experiencia en contratos cuyo objeto haya sido el suministro o renovación de licencias de software, preferiblemente relacionadas con Bentley o similares.",
+          "Las certificaciones deben contener como mínimo el objeto, valor, plazo y entidad contratante."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-020",
+        "categoria": "Financiera",
+        "descripcion": "Certificación bancaria (post-adjudicación).",
+        "estado": null,
+        "referencia_pliego": "Página 10, Numeral 4",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Allegar la certificación bancaria al momento de adjudicación para ingresar datos al SIIF NACIÓN.",
+          "Debe indicar nombre de la entidad financiera, número de cuenta (ahorros o corriente), y que la cuenta está activa y vigente.",
+          "Su expedición no debe ser mayor a 30 días calendario."
+        ],
+        "documento_adjunto": "/uploads/BANCO COMERCIAL COLOMBIANO C.pdf",
+        "nombre_documento": "BANCO COMERCIAL COLOMBIANO C.pdf",
+        "validacion_ia_estado": "Cumple",
+        "validacion_ia_observaciones": "La certificación bancaria cumple con todas las condiciones del requerimiento. Indica el nombre de la entidad financiera (Banco Comercial Colombiano S.A.), el tipo de cuenta (Cuenta de Ahorros), el número de cuenta (031-987654-21) y que la cuenta se encuentra activa y vigente. Además, la fecha de expedición es 01 de agosto de 2026, lo que, a la fecha actual del sistema (05 de agosto de 2026), no supera los 30 días calendario de antigüedad."
+      },
+      {
+        "id": "REQ-021",
+        "categoria": "Financiera",
+        "descripcion": "Documento de constitución (para proponentes plurales, post-adjudicación).",
+        "estado": null,
+        "referencia_pliego": "Página 10, Numeral 4",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Exigido si es Consorcio, Unión Temporal o Promesa de Sociedad Futura.",
+          "Debe manifestar la forma de facturación, beneficiario y cuenta bancaria para pagos.",
+          "Los datos deben corresponder al acuerdo de los integrantes y vincularse al SIIF NACIÓN."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-022",
+        "categoria": "Financiera",
+        "descripcion": "Oferta económica.",
+        "estado": null,
+        "referencia_pliego": "Página 18, Oferta económica",
+        "observacion_rag": "La oferta debe cotizar las cantidades mínimas y la totalidad de los ítems requeridos, sin sobrepasar los valores unitarios de referencia y en pesos colombianos, de lo contrario será causal de rechazo.",
+        "completado": false,
+        "subtareas": [
+          "Presentar la oferta económica en la Plataforma SECOP II.",
+          "La oferta debe presentarse en pesos colombianos.",
+          "No adjuntar documentos adicionales repitiendo información de SECOP II. En caso de diferencia, prevalece el valor de la plataforma.",
+          "La oferta no debe ser artificialmente baja.",
+          "No cotizar cantidades mínimas o totalidad de ítems, o sobrepasar valores de referencia, o ser en moneda diferente a COP, son causales de rechazo."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-023",
+        "categoria": "Financiera",
+        "descripcion": "Garantía de seriedad de la oferta.",
+        "estado": null,
+        "referencia_pliego": "Página 19, Causal de rechazo 8",
+        "observacion_rag": "La no entrega de la garantía de seriedad, cuando aplique, es causal de rechazo.",
+        "completado": false,
+        "subtareas": [
+          "Presentar la garantía de seriedad junto con la propuesta, si aplica."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      }
+    ],
+    "carta_observaciones_markdown": "A la atención de:FUERZA AEROESPACIAL COLOMBIANAAsunto: Observaciones al Anexo de la Invitación Pública Proceso de Mínima Cuantía No. 067-00-A-COFAC-CEGOT-2026Estimados señores de la Fuerza Aeroespacial Colombiana,Con referencia a la Invitación Pública del asunto, y en nuestro rol de interesados en participar como proponentes, nos permitimos presentar las siguientes observaciones con el fin de contribuir a la claridad y transparencia del proceso:1.  **Inconsistencia en la Descripción del Objeto de la Experiencia Requerida (Página 13, Literal B.1, y Página 16, Criterios Diferenciales):**    Se ha detectado una incongruencia en la descripción del objeto contractual de la experiencia requerida. Específicamente, en la **Página 13, Literal B.1, sección \"Experiencia\"**, se menciona \"Objeto del Contrato (adquisición y/o venta y/o suministro de sacos terreros)\" como un aspecto a incluir en las certificaciones de experiencia. De manera similar, en la **Página 16, sección \"Acreditación de los criterios diferenciales\"**, se hace referencia a la \"FABRICACIÓN Y/O VENTA O SUMINISTRO SACOS TERREROS Y/O SACOS DE POLIPROPILENO\". Dado que el objeto principal de la invitación es la renovación de licencias de software Bentley MicroStation CONNECT Edition e iTwin Capture Modeler (referenciado en la Página 15), solicitamos respetuosamente la aclaración y corrección de esta descripción para que refleje fielmente el objeto de esta contratación y evite confusiones en la preparación de las ofertas.2.  **Definición de Estructura del Ambiente Común de Datos (CDE) y Plan de Ejecución BIM (BEP):**    El documento menciona el uso de licencias Bentley para la creación de contenido digital y la gestión en la nube (Página 10), implicando un entorno de trabajo colaborativo. Sin embargo, no se especifica la estructura deseada para el Ambiente Común de Datos (CDE), el Plan de Ejecución BIM (BEP) o la nomenclatura estándar para la gestión de la información, de acuerdo con las mejores prácticas y estándares como la NTC-ISO 19650 (referenciado en nuestro contexto corporativo RAG). Solicitamos a la Entidad que aclare si existe una estructura CDE, un BEP o una nomenclatura de archivos requerida, o en su defecto, si los proponentes pueden proponer su propia metodología basada en estándares internacionales, para garantizar la interoperabilidad y la gestión eficiente de la información durante la ejecución del contrato.Agradecemos de antemano su atención a estas observaciones y quedamos a su disposición para cualquier aclaración adicional.Atentamente,[Firma del Representante Legal]INGENIERÍA ASISTIDA POR COMPUTADOR S.A.S. (IAC S.A.S.)NIT: 811.004.721-2",
+    "productos_servicios_a_cotizar": [
+      {
+        "nombre": "Licencias Bentley MicroStation CONNECT Edition",
+        "descripcion": "Renovación de licencias Bentley MicroStation CONNECT Edition",
+        "cantidad": 5.0,
+        "unidad": "Unidad"
+      },
+      {
+        "nombre": "Licencia Bentley iTwin Capture Modeler",
+        "descripcion": "Renovación de licencia Bentley iTwin Capture Modeler",
+        "cantidad": 1.0,
+        "unidad": "Unidad"
+      }
+    ],
+    "fechas_clave": [
+      {
+        "actividad": "Plazo de ejecución del contrato",
+        "fecha_plazo": "Hasta el 30 de SEPTIEMBRE de 2026"
+      },
+      {
+        "actividad": "Vigencia de la oferta",
+        "fecha_plazo": "Tres (3) meses contados a partir de la fecha de cierre"
+      },
+      {
+        "actividad": "Fecha y hora límite para la presentación de propuestas",
+        "fecha_plazo": "Según cronograma del Proceso de Contratación"
+      },
+      {
+        "actividad": "Plazo para formular observaciones a la Invitación Pública e Informe de Evaluación",
+        "fecha_plazo": "Dentro del plazo indicado en el cronograma"
+      }
+    ]
+  }
+]

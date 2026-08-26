@@ -59,14 +59,25 @@ export default function FileUpload({ onAnalysisComplete, isLoading, setIsLoading
       });
 
       if (!res.ok) {
-        throw new Error(`Error en servidor: ${res.statusText}`);
+        let detailMsg = res.statusText || `Código ${res.status}`;
+        try {
+          const errData = await res.json();
+          if (errData.detail) {
+            detailMsg = typeof errData.detail === 'string' ? errData.detail : JSON.stringify(errData.detail);
+          }
+        } catch (_) {}
+        throw new Error(`Error en servidor: ${detailMsg}`);
       }
 
       const data = await res.json();
       onAnalysisComplete(data);
     } catch (err: any) {
       console.error('Error procesando pliego:', err);
-      setErrorMsg('No se pudo conectar con el backend FastAPI (http://localhost:8000).');
+      if (err.name === 'TypeError' || err.message?.includes('fetch') || err.message?.includes('Failed to fetch')) {
+        setErrorMsg('No se pudo conectar con el backend FastAPI (http://localhost:8000). Asegúrate de que el servidor esté activo.');
+      } else {
+        setErrorMsg(err.message || 'Error inesperado al procesar el pliego.');
+      }
     } finally {
       setIsLoading(false);
     }

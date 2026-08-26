@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { Database, ShieldCheck, Sparkles, Upload, FolderOpen, BarChart3 } from 'lucide-react';
+import { Database, ShieldCheck, Upload, FolderOpen, BarChart3 } from 'lucide-react';
 import IacLogo from './IacLogo';
 
 interface HeaderProps {
@@ -27,11 +27,8 @@ export default function Header({ activeMainTab, setActiveMainTab, activeProcesse
             <div className="flex items-center space-x-2">
               <h1 className="text-base sm:text-lg font-black text-brand-dark tracking-tight flex items-center gap-1.5">
                 <span>Licitaciones AI</span>
-                <span className="text-brand-accent font-extrabold">SaaS CRM</span>
+                <span className="text-brand-accent font-extrabold">SaaS</span>
               </h1>
-              <span className="bg-brand-accent/10 text-brand-accent text-[11px] font-bold px-2.5 py-0.5 rounded-full border border-brand-accent/30 flex items-center gap-1">
-                <Sparkles className="w-3 h-3 text-brand-accent" /> Bentley BIM Enterprise
-              </span>
             </div>
             <p className="text-xs text-slate-500 font-medium">
               Gestión RAG & Licitaciones NTC-ISO 19650 — <span className="text-brand-dark font-mono text-[10px] bg-slate-100 px-1.5 py-0.2 rounded border border-slate-200">NIT 811.004.721-2</span>
@@ -97,7 +94,7 @@ export default function Header({ activeMainTab, setActiveMainTab, activeProcesse
             }`}
         >
           <BarChart3 className={`w-4 h-4 ${activeMainTab === 'metricas' ? 'text-brand-accent' : 'text-slate-400'}`} />
-          <span>3. Dashboard de Métricas CRM</span>
+          <span>3. Dashboard de Métricas</span>
         </button>
       </div>
     </header>

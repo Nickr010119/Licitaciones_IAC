@@ -1,21 +1,21 @@
 [
   {
-    "id": "PROC-2026-001",
-    "estado_proceso": "Activo",
-    "fecha_cierre": "2026-09-30",
+    "id": "PROC-2026-003",
+    "estado_proceso": null,
+    "fecha_cierre": null,
     "motivo_cierre": null,
-    "titulo_licitacion": "INVITACIÓN PÚBLICA PROCESO DE MÍNIMA CUANTÍA No. 067-00-A-COFAC-CEGOT-2026",
+    "titulo_licitacion": "ANEXO A LA INVITACIÓN PÚBLICA PROCESO DE MÍNIMA CUANTÍA No. 067-00-A-COFAC-CEGOT-2026",
     "entidad_licitante": "FUERZA AEROESPACIAL COLOMBIANA",
     "cuantia_estimada_cop": 51091418.0,
-    "score_viabilidad_go_nogo": 95,
-    "resumen_ejecutivo": "La invitación pública No. 067-00-A-COFAC-CEGOT-2026 de la Fuerza Aeroespacial Colombiana busca la renovación de licencias Bentley MicroStation CONNECT Edition e iTwin Capture Modeler. El valor estimado asciende a $51,091,418 COP. Este proceso está limitado a MiPymes y requiere experiencia en contratos similares con un valor igual o superior al presupuesto oficial, además de un certificado de partner autorizado de Bentley. La viabilidad para INGENIERÍA ASISTIDA POR COMPUTADOR S.A.S. (IAC S.A.S.) es muy alta, con un score_viabilidad_go_nogo de 95/100. Nuestra empresa cumple ampliamente con los requisitos de experiencia técnica, dado que hemos ejecutado proyectos significativamente mayores ($2.8B y $1.9B COP) con objetos contractuales directamente relacionados con licenciamiento e implementación de software Bentley. Financieramente, no se exigen indicadores específicos y nuestra empresa cuenta con una sólida posición, lo que asegura el cumplimiento. La acreditación como partner autorizado de Bentley es un requisito clave que se considera factible por nuestra especialización. Se han identificado algunas inconsistencias en el pliego, como la referencia a \"sacos terreros\" en la descripción de la experiencia, que serán abordadas en una carta de observaciones formal, sin afectar nuestra capacidad para cumplir con el objeto principal.",
+    "score_viabilidad_go_nogo": 88,
+    "resumen_ejecutivo": "El presente proceso de mínima cuantía No. 067-00-A-COFAC-CEGOT-2026, emitido por la Fuerza Aeroespacial Colombiana, tiene como objetivo la adquisición de licencias de software Bentley (MicroStation CONNECT Edition y iTwin Capture Modeler). La cuantía estimada es de $51.091.418 COP. Ingenieria Asistida Por Computador S.A.S. (IAC S.A.S.) presenta una alta viabilidad para este proceso. Financieramente, IAC S.A.S. mantiene una excelente posición, con un índice de liquidez RUP de 4.07, un patrimonio neto robusto y una capacidad máxima de contratación de $38,500,000,000 COP, que supera ampliamente el valor de la licitación. La empresa cuenta con experiencia altamente relevante en la implementación y licenciamiento de software Bentley para entidades como SATENA ($2.850.000.000 COP) y Formas de Acero S.A.S. ($1.920.000.000 COP), además de experiencia previa con la Fuerza Aérea Colombiana. El Registro Único de Proponentes (RUP) de IAC S.A.S. está vigente y registra códigos UNSPSC acordes con el objeto de la contratación (43.23.26 y 81.11.22). El principal riesgo identificado es la ausencia de un certificado explícito de 'Partner Autorizado Bentley Systems' en el contexto RAG proporcionado, lo cual es un requisito técnico habilitante crucial. Aunque la experiencia de IAC S.A.S. sugiere que actúa como un proveedor de soluciones Bentley, la falta de este documento directo podría requerir subsanación. La empresa está clasificada como Pequeña Empresa, lo que podría permitirle beneficiarse de criterios diferenciales en caso de aplicación. En general, la capacidad técnica y financiera de IAC S.A.S. se alinea fuertemente con los requisitos del pliego, siendo el certificado de partnership el único punto de atención, lo que resulta en un score de viabilidad de 88.",
     "requisitos": [
       {
         "id": "REQ-001",
         "categoria": "Legal",
-        "descripcion": "Verificación de no estar incurso en inhabilidades e incompatibilidades o prohibiciones para participar en procesos públicos ni celebrar contratos con entidades estatales.",
+        "descripcion": "Verificar no estar incurso en inhabilidades, incompatibilidades o prohibiciones para participar en procesos públicos o celebrar contratos con entidades estatales.",
         "estado": null,
-        "referencia_pliego": "Página 1, Numeral 3",
+        "referencia_pliego": "Numeral 1.3, página 1",
         "observacion_rag": null,
         "completado": false,
         "subtareas": [],
@@ -27,14 +27,16 @@
       {
         "id": "REQ-002",
         "categoria": "Legal",
-        "descripcion": "Documentos otorgados en castellano y traducciones oficiales de documentos en lengua extranjera.",
+        "descripcion": "Acreditar el cumplimiento de todas las condiciones y requisitos señalados en la Invitación a contratar electrónica y en el presente documento.",
         "estado": null,
-        "referencia_pliego": "Página 2, Numeral 4",
+        "referencia_pliego": "Numeral 1.4, página 1",
         "observacion_rag": null,
         "completado": false,
         "subtareas": [
-          "Los documentos en lengua extranjera deben ser traducidos al castellano y presentarse junto con su original.",
-          "La traducción oficial debe cumplir el trámite de apostilla o consularización para el momento de aceptación de la oferta."
+          "Reunir la información y documentación exigida",
+          "Verificar la vigencia de los documentos",
+          "Acreditar que la documentación contiene la información completa",
+          "Acreditar que las fechas de expedición de los documentos se encuentran dentro de los plazos exigidos"
         ],
         "documento_adjunto": null,
         "nombre_documento": null,
@@ -43,15 +45,14 @@
       },
       {
         "id": "REQ-003",
-        "categoria": "Legal",
-        "descripcion": "Documentos públicos otorgados en el exterior.",
+        "categoria": "Técnica",
+        "descripcion": "Presentar la propuesta a través de la plataforma SECOP II.",
         "estado": null,
-        "referencia_pliego": "Página 3, Numeral 5",
+        "referencia_pliego": "Numeral 1.11, página 1; Numeral 2.12, página 6",
         "observacion_rag": null,
         "completado": false,
         "subtareas": [
-          "Presentar con la Oferta sin necesidad de legalización según Convención sobre abolición de requisito de legalización y Ley 1564 de 2012.",
-          "Para el momento de la Adjudicación, presentar documentos legalizados conforme a la normativa aplicable."
+          "Asegurar que la propuesta sea publicada en el espacio dispuesto en la plataforma y en el plazo previsto"
         ],
         "documento_adjunto": null,
         "nombre_documento": null,
@@ -61,15 +62,12 @@
       {
         "id": "REQ-004",
         "categoria": "Legal",
-        "descripcion": "Acreditación de la condición de MiPyme.",
+        "descripcion": "Revisar y diligenciar totalmente los formatos y anexos de la invitación electrónica.",
         "estado": null,
-        "referencia_pliego": "Página 4, Numeral 7",
+        "referencia_pliego": "Numeral 1.12, página 1",
         "observacion_rag": null,
         "completado": false,
-        "subtareas": [
-          "Cumplir con lo establecido en el artículo 2.2.1.2.4.2.4 del Decreto 1082 de 2015 modificado por el Decreto 1860 de 2021.",
-          "Debe ser allegado junto con la oferta (no subsanable ni requerible)."
-        ],
+        "subtareas": [],
         "documento_adjunto": null,
         "nombre_documento": null,
         "validacion_ia_estado": null,
@@ -78,14 +76,14 @@
       {
         "id": "REQ-005",
         "categoria": "Legal",
-        "descripcion": "Documentación para estudio de seguridad del personal asignado (post-adjudicación).",
+        "descripcion": "Presentar los documentos y comunicaciones en castellano.",
         "estado": null,
-        "referencia_pliego": "Página 6, Numeral 11",
+        "referencia_pliego": "Numeral 2.4, página 2",
         "observacion_rag": null,
         "completado": false,
         "subtareas": [
-          "Presentar la totalidad de la documentación una vez adjudicado el contrato, si es requerido por la Entidad.",
-          "El MINISTERIO se reserva el derecho de no aceptar la vinculación de personas que no aprueben los estudios de seguridad."
+          "Si los documentos están en lengua extranjera, adjuntar traducción oficial junto con el original",
+          "Para la aceptación de la oferta, presentar la traducción oficial cumpliendo el trámite de apostilla o consularización"
         ],
         "documento_adjunto": null,
         "nombre_documento": null,
@@ -95,14 +93,14 @@
       {
         "id": "REQ-006",
         "categoria": "Legal",
-        "descripcion": "Manifestación y justificación de información reservada.",
+        "descripcion": "Presentar documentos públicos otorgados en el exterior sin legalización, excepto poderes generales o especiales.",
         "estado": null,
-        "referencia_pliego": "Página 7, Numeral 17",
+        "referencia_pliego": "Numeral 2.5, página 3",
         "observacion_rag": null,
         "completado": false,
         "subtareas": [
-          "Manifestar con absoluta claridad y precisión en la oferta qué información tiene carácter reservado y la disposición legal que lo ampara.",
-          "Adjuntar la justificación correspondiente al momento de presentar la propuesta."
+          "Para el momento de la adjudicación, presentar los documentos públicos del extranjero legalizados de conformidad con la normativa aplicable",
+          "Cumplir lineamientos de Circular Externa No. 17 de 11 de febrero de 2015 de Colombia Compra Eficiente"
         ],
         "documento_adjunto": null,
         "nombre_documento": null,
@@ -112,13 +110,14 @@
       {
         "id": "REQ-007",
         "categoria": "Legal",
-        "descripcion": "Acreditación de pago al Sistema de Seguridad Social Integral y Parafiscales.",
+        "descripcion": "Cumplir con los requisitos establecidos en el numeral 2.2.1.2.4.2.4 del Decreto 1082 de 2015 para acreditar la condición de MiPymes (si aplica la limitación de la convocatoria).",
         "estado": null,
-        "referencia_pliego": "Página 9, Numeral 3, Nota b",
+        "referencia_pliego": "Numeral 2.7, página 4; Nota 1, Numeral 4.D, página 17",
         "observacion_rag": null,
         "completado": false,
         "subtareas": [
-          "Acreditar estar al día en los pagos de los últimos seis (06) meses, por parte del revisor fiscal o representante legal (según aplique), para la realización de pagos."
+          "Adjuntar la acreditación junto con la oferta (no subsanable si el proceso se limita)",
+          "Para proponentes plurales, al menos un integrante debe acreditar calidad MiPymes con participación igual o superior al 10%"
         ],
         "documento_adjunto": null,
         "nombre_documento": null,
@@ -128,13 +127,13 @@
       {
         "id": "REQ-008",
         "categoria": "Legal",
-        "descripcion": "Certificación de exención de aportes al SENA e ICBF.",
+        "descripcion": "Mantener la validez de la oferta por un término mínimo de tres (3) meses.",
         "estado": null,
-        "referencia_pliego": "Página 9, Numeral 3, Nota c",
+        "referencia_pliego": "Numeral 2.15, página 6",
         "observacion_rag": null,
         "completado": false,
         "subtareas": [
-          "Presentar certificación bajo gravedad de juramento en caso de exención de aportes según Artículo 114-1 del Estatuto Tributario."
+          "La validez se cuenta a partir de la fecha de cierre"
         ],
         "documento_adjunto": null,
         "nombre_documento": null,
@@ -144,12 +143,14 @@
       {
         "id": "REQ-009",
         "categoria": "Legal",
-        "descripcion": "Cuestionario de requisitos habilitantes jurídicos de la plataforma SECOP II.",
+        "descripcion": "Si la propuesta incluye información reservada, se debe manifestar con claridad y precisión, identificando el documento y la disposición legal que lo ampara.",
         "estado": null,
-        "referencia_pliego": "Página 13, Literal A",
+        "referencia_pliego": "Numeral 2.17, página 7",
         "observacion_rag": null,
         "completado": false,
-        "subtareas": [],
+        "subtareas": [
+          "Solicitar la confidencialidad y adjuntar la justificación correspondiente al momento de presentar la propuesta"
+        ],
         "documento_adjunto": null,
         "nombre_documento": null,
         "validacion_ia_estado": null,
@@ -157,14 +158,15 @@
       },
       {
         "id": "REQ-010",
-        "categoria": "Legal",
-        "descripcion": "Documento de asociación del contrato.",
+        "categoria": "Financiera",
+        "descripcion": "Presentar acreditación de estar al día en el pago de aportes al Sistema de Seguridad Social Integral y Parafiscales.",
         "estado": null,
-        "referencia_pliego": "Página 14, Numeral 2",
+        "referencia_pliego": "Numeral 3.3.b, página 9",
         "observacion_rag": null,
         "completado": false,
         "subtareas": [
-          "Presentar el documento de asociación del contrato en caso de acreditar experiencia adquirida en modalidades asociativas (Consorcio, Unión Temporal o Promesa de Sociedad Futura)."
+          "La acreditación debe corresponder a los últimos seis (06) meses",
+          "Si aplica exención según Art. 114-1 Estatuto Tributario, presentar certificación bajo gravedad de juramento"
         ],
         "documento_adjunto": null,
         "nombre_documento": null,
@@ -173,29 +175,28 @@
       },
       {
         "id": "REQ-011",
-        "categoria": "Legal",
-        "descripcion": "Registro Único Tributario (RUT).",
+        "categoria": "Financiera",
+        "descripcion": "Presentar certificación bancaria indicando nombre de la entidad financiera, número de cuenta (ahorros o corriente), activa y vigente (post-adjudicación).",
         "estado": null,
-        "referencia_pliego": "Página 16, Otros: Documentos económicos",
+        "referencia_pliego": "Numeral 3.4, página 9; Numeral 4.C, página 16",
         "observacion_rag": null,
-        "completado": false,
+        "completado": true,
         "subtareas": [
-          "Presentar fotocopia del RUT con fecha de generación no mayor a 30 días calendario anteriores a la fecha de cierre del proceso.",
-          "Para proponente plural, presentar por integrante junto con la oferta.",
-          "Una vez notificada la adjudicación, inscribirse ante la DIAN y presentar documento a la Entidad."
+          "La expedición de la certificación no debe ser mayor a 30 días calendario",
+          "En caso de proponente plural (Consorcio, UT, Promesa de Sociedad Futura), el documento de constitución debe manifestar forma de facturación y beneficiario"
         ],
-        "documento_adjunto": null,
-        "nombre_documento": null,
-        "validacion_ia_estado": null,
-        "validacion_ia_observaciones": null
+        "documento_adjunto": "/uploads/BANCO COMERCIAL COLOMBIANO C.pdf",
+        "nombre_documento": "BANCO COMERCIAL COLOMBIANO C.pdf",
+        "validacion_ia_estado": "Cumple",
+        "validacion_ia_observaciones": "El documento cumple con todas las condiciones del requerimiento. La certificación bancaria indica el nombre de la entidad financiera (Banco Comercial Colombiano S.A.), el número de cuenta (031-987654-21) y el tipo de cuenta (Ahorros). Además, se especifica que la cuenta está ACTIVA Y VIGENTE. La fecha de expedición del documento es 01 de agosto de 2026, lo cual, a la fecha actual del sistema (11 de agosto de 2026), significa que tiene 10 días de expedido, cumpliendo con la condición de no ser mayor a 30 días calendario. Dado que el proponente es una única sociedad (SOLUCIONES TECNOLÓGICAS S.A.S.), la condición para proponentes plurales no aplica."
       },
       {
         "id": "REQ-012",
         "categoria": "Legal",
-        "descripcion": "Propuesta completa con toda la información y documentos necesarios para la comparación objetiva.",
+        "descripcion": "Cumplir con los requisitos habilitantes jurídicos consignados en el cuestionario de la plataforma SECOP II.",
         "estado": null,
-        "referencia_pliego": "Página 19, Causal de rechazo 5",
-        "observacion_rag": "La omisión de información o documentos necesarios para la comparación objetiva o el incumplimiento de requisitos no subsanados son causales de rechazo.",
+        "referencia_pliego": "Numeral 4.A, página 13",
+        "observacion_rag": null,
         "completado": false,
         "subtareas": [],
         "documento_adjunto": null,
@@ -205,13 +206,18 @@
       },
       {
         "id": "REQ-013",
-        "categoria": "Legal",
-        "descripcion": "Coherencia en la identidad del proponente.",
+        "categoria": "Técnica",
+        "descripcion": "Acreditar experiencia con máximo dos (02) contratos con objeto similar al del presente proceso (distribución, comercialización o venta de licencias de software de análisis de evidencia digital), cuya sumatoria de valores sea igual o superior al 100% del presupuesto oficial.",
         "estado": null,
-        "referencia_pliego": "Página 19, Causal de rechazo 9",
-        "observacion_rag": "La oferta presentada por un proponente distinto al que aparece en los documentos soporte o anexos será causal de rechazo.",
+        "referencia_pliego": "Numeral 4.B.1, página 13; Nota 1, Numeral 4.B.1, página 13",
+        "observacion_rag": null,
         "completado": false,
-        "subtareas": [],
+        "subtareas": [
+          "Adjuntar certificaciones o copias de contratos ejecutados con entidades públicas o privadas",
+          "Las certificaciones deben incluir: Nombre y firma del contratante, fecha de expedición, nombre o razón social del contratista, NIT, número de contrato, objeto, cuantía, nombre, firma, cargo y teléfono de quien expide, fecha de inicio y terminación, valor de adición (si aplica), ficha técnica y/o especificaciones técnicas, factura de venta",
+          "No se admiten autocertificaciones",
+          "La copia del contrato y acta de recibo final o liquidación pueden reemplazar la certificación si contienen toda la información"
+        ],
         "documento_adjunto": null,
         "nombre_documento": null,
         "validacion_ia_estado": null,
@@ -219,13 +225,15 @@
       },
       {
         "id": "REQ-014",
-        "categoria": "Legal",
-        "descripcion": "Objeto social del proponente que permita ejecutar el contrato.",
+        "categoria": "Técnica",
+        "descripcion": "Acreditar experiencia adquirida en modalidades asociativas (Consorcios, Uniones Temporales o Promesa de Sociedad Futura), afectando el valor según el porcentaje de participación del integrante.",
         "estado": null,
-        "referencia_pliego": "Página 20, Causal de rechazo 17",
-        "observacion_rag": "El objeto social del proponente (o sus integrantes si es plural) debe permitir ejecutar el objeto del contrato, de lo contrario será causal de rechazo.",
+        "referencia_pliego": "Numeral 4.B.2, página 14",
+        "observacion_rag": null,
         "completado": false,
-        "subtareas": [],
+        "subtareas": [
+          "Presentar el documento de asociación del contrato que se desea certificar"
+        ],
         "documento_adjunto": null,
         "nombre_documento": null,
         "validacion_ia_estado": null,
@@ -233,13 +241,16 @@
       },
       {
         "id": "REQ-015",
-        "categoria": "Legal",
-        "descripcion": "Autorización del órgano social para el representante legal.",
+        "categoria": "Técnica",
+        "descripcion": "Acreditar experiencia específica para proponentes extranjeros, cumpliendo los mismos requisitos que para nacionales.",
         "estado": null,
-        "referencia_pliego": "Página 20, Causal de rechazo 18",
-        "observacion_rag": "Si el representante legal tiene limitaciones o no cuenta con autorización suficiente del órgano social para comprometer a la sociedad, será causal de rechazo.",
+        "referencia_pliego": "Numeral 4.B.3, página 14",
+        "observacion_rag": null,
         "completado": false,
-        "subtareas": [],
+        "subtareas": [
+          "Si los contratos son en moneda diferente a COP, la conversión se realizará sobre la TRM o tasa de cambio del día de terminación del contrato y luego a SMMLV con el valor del salario que rija en Colombia a la fecha de terminación del Contrato",
+          "Los documentos deben cumplir los lineamientos establecidos en la Circular Externa No. 17 de 11 de febrero de 2015 de Colombia Compra Eficiente"
+        ],
         "documento_adjunto": null,
         "nombre_documento": null,
         "validacion_ia_estado": null,
@@ -248,15 +259,14 @@
       {
         "id": "REQ-016",
         "categoria": "Técnica",
-        "descripcion": "Acreditación de experiencia general en contratos.",
+        "descripcion": "Presentar certificado o documento oficial emitido por Bentley Systems o por un distribuidor autorizado, que acredite al proponente como partner autorizado para la comercialización de las licencias y servicios correspondientes.",
         "estado": null,
-        "referencia_pliego": "Página 13, Literal B.1",
+        "referencia_pliego": "Numeral 4.B.4, página 15",
         "observacion_rag": null,
         "completado": false,
         "subtareas": [
-          "Acreditar con máximo dos (02) contratos.",
-          "La sumatoria de los valores de los contratos debe ser igual o superior al presupuesto oficial de esta contratación ($51,091,418 COP).",
-          "Los contratos deben tener un objeto similar al del presente proceso (renovación de licencias de software de análisis de evidencia digital)."
+          "El documento debe estar vigente al momento de presentación de la oferta, firma del contrato y hasta el cumplimiento del plazo de ejecución del contrato",
+          "Debe incluir la referencia explícita a las licencias de software que serán objeto de este proceso contractual"
         ],
         "documento_adjunto": null,
         "nombre_documento": null,
@@ -266,16 +276,13 @@
       {
         "id": "REQ-017",
         "categoria": "Técnica",
-        "descripcion": "Certificaciones o copias de contratos ejecutados para acreditar experiencia.",
+        "descripcion": "Aportar certificaciones que acrediten experiencia en contratos cuyo objeto haya sido el suministro o renovación de licencias de software, preferiblemente relacionadas con Bentley o similares.",
         "estado": null,
-        "referencia_pliego": "Página 13, Literal B.1",
+        "referencia_pliego": "Numeral 4.B.4, página 15",
         "observacion_rag": null,
         "completado": false,
         "subtareas": [
-          "Adjuntar un máximo de dos (02) certificaciones o copias de contratos ejecutados (públicos o privados).",
-          "Deben incluir: Nombre y firma de la persona natural/jurídica contratante, Fecha de expedición de la certificación, Nombre/razón social de la empresa contratista, NIT del Contratista, Número del contrato/Convenio, Objeto del Contrato, Cuantía del contrato/valor total, Nombre firma, cargo y teléfono de quien expide la certificación, Fecha de iniciación y Terminación del Contrato, Valor de adición al contrato (si aplica), Ficha Técnica y/o Especificaciones Técnicas de los elementos a certificar, Factura de Venta.",
-          "Las auto-certificaciones no son admitidas (Pág. 14, Nota 2).",
-          "La certificación puede ser reemplazada por copia del contrato y acta de recibo final/liquidación, siempre que contengan la información requerida (Pág. 14)."
+          "Las certificaciones deberán contener como mínimo el objeto, valor, plazo y entidad contratante"
         ],
         "documento_adjunto": null,
         "nombre_documento": null,
@@ -284,17 +291,16 @@
       },
       {
         "id": "REQ-018",
-        "categoria": "Técnica",
-        "descripcion": "Certificado de Partner Autorizado de Bentley Systems.",
+        "categoria": "Legal",
+        "descripcion": "Presentar fotocopia del RUT (Registro Único Tributario).",
         "estado": null,
-        "referencia_pliego": "Página 15, Numeral 4",
+        "referencia_pliego": "Numeral 4.C, página 16",
         "observacion_rag": null,
         "completado": false,
         "subtareas": [
-          "Presentar certificado o documento oficial emitido por Bentley Systems o un distribuidor autorizado.",
-          "Debe acreditar que el proponente es un partner autorizado del fabricante para la comercialización de las licencias y servicios correspondientes.",
-          "Debe estar vigente al momento de presentación de la oferta, firma del contrato y hasta el cumplimiento del plazo de ejecución.",
-          "Debe incluir referencia explícita a las licencias de software objeto de este proceso contractual."
+          "La fecha de generación del documento no debe ser mayor a 30 días calendario anteriores a la fecha de cierre del proceso",
+          "En caso de proponente plural, presentar el RUT por cada integrante",
+          "Si es proponente plural y se notifica de la adjudicación, deberá inscribirse ante la DIAN (si aplica) y presentar el documento a la Entidad"
         ],
         "documento_adjunto": null,
         "nombre_documento": null,
@@ -303,87 +309,17 @@
       },
       {
         "id": "REQ-019",
-        "categoria": "Técnica",
-        "descripcion": "Certificaciones de experiencia específica en suministro/renovación de licencias de software.",
+        "categoria": "Financiera",
+        "descripcion": "Presentar la oferta económica en la Plataforma SECOP II en pesos colombianos, ofreciendo todos los bienes requeridos en el Anexo Técnico.",
         "estado": null,
-        "referencia_pliego": "Página 15, Numeral 4",
+        "referencia_pliego": "Numeral 5, página 18; Numeral 2.14, página 6",
         "observacion_rag": null,
         "completado": false,
         "subtareas": [
-          "Aportar certificaciones que acrediten experiencia en contratos cuyo objeto haya sido el suministro o renovación de licencias de software, preferiblemente relacionadas con Bentley o similares.",
-          "Las certificaciones deben contener como mínimo el objeto, valor, plazo y entidad contratante."
-        ],
-        "documento_adjunto": null,
-        "nombre_documento": null,
-        "validacion_ia_estado": null,
-        "validacion_ia_observaciones": null
-      },
-      {
-        "id": "REQ-020",
-        "categoria": "Financiera",
-        "descripcion": "Certificación bancaria (post-adjudicación).",
-        "estado": null,
-        "referencia_pliego": "Página 10, Numeral 4",
-        "observacion_rag": null,
-        "completado": false,
-        "subtareas": [
-          "Allegar la certificación bancaria al momento de adjudicación para ingresar datos al SIIF NACIÓN.",
-          "Debe indicar nombre de la entidad financiera, número de cuenta (ahorros o corriente), y que la cuenta está activa y vigente.",
-          "Su expedición no debe ser mayor a 30 días calendario."
-        ],
-        "documento_adjunto": "/uploads/BANCO COMERCIAL COLOMBIANO C.pdf",
-        "nombre_documento": "BANCO COMERCIAL COLOMBIANO C.pdf",
-        "validacion_ia_estado": "Cumple",
-        "validacion_ia_observaciones": "La certificación bancaria cumple con todas las condiciones del requerimiento. Indica el nombre de la entidad financiera (Banco Comercial Colombiano S.A.), el tipo de cuenta (Cuenta de Ahorros), el número de cuenta (031-987654-21) y que la cuenta se encuentra activa y vigente. Además, la fecha de expedición es 01 de agosto de 2026, lo que, a la fecha actual del sistema (05 de agosto de 2026), no supera los 30 días calendario de antigüedad."
-      },
-      {
-        "id": "REQ-021",
-        "categoria": "Financiera",
-        "descripcion": "Documento de constitución (para proponentes plurales, post-adjudicación).",
-        "estado": null,
-        "referencia_pliego": "Página 10, Numeral 4",
-        "observacion_rag": null,
-        "completado": false,
-        "subtareas": [
-          "Exigido si es Consorcio, Unión Temporal o Promesa de Sociedad Futura.",
-          "Debe manifestar la forma de facturación, beneficiario y cuenta bancaria para pagos.",
-          "Los datos deben corresponder al acuerdo de los integrantes y vincularse al SIIF NACIÓN."
-        ],
-        "documento_adjunto": null,
-        "nombre_documento": null,
-        "validacion_ia_estado": null,
-        "validacion_ia_observaciones": null
-      },
-      {
-        "id": "REQ-022",
-        "categoria": "Financiera",
-        "descripcion": "Oferta económica.",
-        "estado": null,
-        "referencia_pliego": "Página 18, Oferta económica",
-        "observacion_rag": "La oferta debe cotizar las cantidades mínimas y la totalidad de los ítems requeridos, sin sobrepasar los valores unitarios de referencia y en pesos colombianos, de lo contrario será causal de rechazo.",
-        "completado": false,
-        "subtareas": [
-          "Presentar la oferta económica en la Plataforma SECOP II.",
-          "La oferta debe presentarse en pesos colombianos.",
-          "No adjuntar documentos adicionales repitiendo información de SECOP II. En caso de diferencia, prevalece el valor de la plataforma.",
-          "La oferta no debe ser artificialmente baja.",
-          "No cotizar cantidades mínimas o totalidad de ítems, o sobrepasar valores de referencia, o ser en moneda diferente a COP, son causales de rechazo."
-        ],
-        "documento_adjunto": null,
-        "nombre_documento": null,
-        "validacion_ia_estado": null,
-        "validacion_ia_observaciones": null
-      },
-      {
-        "id": "REQ-023",
-        "categoria": "Financiera",
-        "descripcion": "Garantía de seriedad de la oferta.",
-        "estado": null,
-        "referencia_pliego": "Página 19, Causal de rechazo 8",
-        "observacion_rag": "La no entrega de la garantía de seriedad, cuando aplique, es causal de rechazo.",
-        "completado": false,
-        "subtareas": [
-          "Presentar la garantía de seriedad junto con la propuesta, si aplica."
+          "No adjuntar documentos adicionales repitiendo la información ya indicada en la lista de artículos de la oferta económica en SECOP II, solo se tendrá en cuenta el valor indicado en la plataforma",
+          "La oferta debe presentarse en pesos colombianos",
+          "La oferta económica no es subsanable",
+          "No se pueden presentar propuestas parciales, es decir, se deben ofrecer todos los bienes requeridos"
         ],
         "documento_adjunto": null,
         "nombre_documento": null,
@@ -391,37 +327,326 @@
         "validacion_ia_observaciones": null
       }
     ],
-    "carta_observaciones_markdown": "A la atención de:FUERZA AEROESPACIAL COLOMBIANAAsunto: Observaciones al Anexo de la Invitación Pública Proceso de Mínima Cuantía No. 067-00-A-COFAC-CEGOT-2026Estimados señores de la Fuerza Aeroespacial Colombiana,Con referencia a la Invitación Pública del asunto, y en nuestro rol de interesados en participar como proponentes, nos permitimos presentar las siguientes observaciones con el fin de contribuir a la claridad y transparencia del proceso:1.  **Inconsistencia en la Descripción del Objeto de la Experiencia Requerida (Página 13, Literal B.1, y Página 16, Criterios Diferenciales):**    Se ha detectado una incongruencia en la descripción del objeto contractual de la experiencia requerida. Específicamente, en la **Página 13, Literal B.1, sección \"Experiencia\"**, se menciona \"Objeto del Contrato (adquisición y/o venta y/o suministro de sacos terreros)\" como un aspecto a incluir en las certificaciones de experiencia. De manera similar, en la **Página 16, sección \"Acreditación de los criterios diferenciales\"**, se hace referencia a la \"FABRICACIÓN Y/O VENTA O SUMINISTRO SACOS TERREROS Y/O SACOS DE POLIPROPILENO\". Dado que el objeto principal de la invitación es la renovación de licencias de software Bentley MicroStation CONNECT Edition e iTwin Capture Modeler (referenciado en la Página 15), solicitamos respetuosamente la aclaración y corrección de esta descripción para que refleje fielmente el objeto de esta contratación y evite confusiones en la preparación de las ofertas.2.  **Definición de Estructura del Ambiente Común de Datos (CDE) y Plan de Ejecución BIM (BEP):**    El documento menciona el uso de licencias Bentley para la creación de contenido digital y la gestión en la nube (Página 10), implicando un entorno de trabajo colaborativo. Sin embargo, no se especifica la estructura deseada para el Ambiente Común de Datos (CDE), el Plan de Ejecución BIM (BEP) o la nomenclatura estándar para la gestión de la información, de acuerdo con las mejores prácticas y estándares como la NTC-ISO 19650 (referenciado en nuestro contexto corporativo RAG). Solicitamos a la Entidad que aclare si existe una estructura CDE, un BEP o una nomenclatura de archivos requerida, o en su defecto, si los proponentes pueden proponer su propia metodología basada en estándares internacionales, para garantizar la interoperabilidad y la gestión eficiente de la información durante la ejecución del contrato.Agradecemos de antemano su atención a estas observaciones y quedamos a su disposición para cualquier aclaración adicional.Atentamente,[Firma del Representante Legal]INGENIERÍA ASISTIDA POR COMPUTADOR S.A.S. (IAC S.A.S.)NIT: 811.004.721-2",
+    "carta_observaciones_markdown": "FUERZA AEROESPACIAL COLOMBIANA\nAtención: PROCESO DE MÍNIMA CUANTÍA No. 067-00-A-COFAC-CEGOT-2026\n\nASUNTO: Observaciones al Anexo a la Invitación Pública del Proceso de Mínima Cuantía No. 067-00-A-COFAC-CEGOT-2026\n\nCordial saludo,\n\nEn nombre de INGENIERÍA ASISTIDA POR COMPUTADOR S.A.S. (IAC S.A.S.), y en mi carácter de proponente interesado en participar en el Proceso de Mínima Cuantía No. 067-00-A-COFAC-CEGOT-2026, me permito presentar las siguientes observaciones al Anexo a la Invitación Pública, con el fin de garantizar la claridad, objetividad y transparencia del proceso.\n\n1.  **Inconsistencia en la descripción del objeto contractual para acreditación de experiencia (Numeral 4.B.1, página 13):**\n    *   El documento establece textualmente en el numeral 4.B.1, bajo el título \"Experiencia\", que los contratos a certificar deben incluir en su objeto: \"(adquisición y/o venta y/o suministro de sacos terreros)\".\n    *   Sin embargo, en la \"Nota 1\" del mismo numeral 4.B.1, se aclara que \"En caso de que el contrato tenga varios ítems solo se tendrá en cuenta el presupuesto de los ítems que tengan relación con distribución y/o comercialización y/o venta de licencias de software de análisis de evidencia digital.\"\n    *   Esta contradicción genera una ambigüedad significativa respecto al objeto de experiencia requerido. Solicitamos amablemente a la Entidad aclarar si el objeto a acreditar es la \"adquisición y/o venta y/o suministro de sacos terreros\" o la \"distribución y/o comercialización y/o venta de licencias de software de análisis de evidencia digital\". Considerando el objeto principal de la invitación (licencias Bentley), se presume que el requisito de experiencia debe estar alineado con la adquisición o comercialización de software.\n\n2.  **Inconsistencia en la descripción del objeto contractual para criterios diferenciales de MiPymes (Numeral 4.D.1, página 16):**\n    *   El numeral 4.D.1, \"Acreditación de los criterios diferenciales\", menciona que el requisito habilitante diferencial para MiPymes se relaciona con contratos \"cuyo objeto sea la FABRICACIÓN Y/O VENTA O SUMINISTRO SACOS TERREROS Y/O SACOS DE POLIPROPILENO\".\n    *   No obstante, la tabla en la página 17 del mismo documento, bajo la columna \"Criterios diferenciales para promover y facilitar la participación a MIPYMES...\", describe la experiencia requerida como \"renovación de licencias Bentley microstation y licencia Bentley itwin capture modeler\".\n    *   Al igual que la observación anterior, existe una clara discordancia en la descripción del objeto para los criterios diferenciales. Se requiere que la Entidad aclare cuál es el objeto contractual correcto para la acreditación diferencial de MiPymes, ya que las referencias a \"sacos terreros\" no corresponden con el objeto principal de la presente invitación pública.\n\nConsideramos que estas aclaraciones son fundamentales para que los proponentes puedan presentar ofertas conformes y para evitar posibles rechazos por inconsistencias en la interpretación de los pliegos. Agradecemos su pronta atención a estas observaciones y quedamos a la espera de las aclaraciones correspondientes a través del SECOP II.\n\nAtentamente,\n\n[Su Nombre/Representante Legal de IAC S.A.S.]\nINGENIERÍA ASISTIDA POR COMPUTADOR S.A.S.\nNIT: 811.004.721-2",
     "productos_servicios_a_cotizar": [
       {
         "nombre": "Licencias Bentley MicroStation CONNECT Edition",
-        "descripcion": "Renovación de licencias Bentley MicroStation CONNECT Edition",
+        "descripcion": "Bentley (MicroStation CONNECT Edition)",
         "cantidad": 5.0,
         "unidad": "Unidad"
       },
       {
         "nombre": "Licencia Bentley iTwin Capture Modeler",
-        "descripcion": "Renovación de licencia Bentley iTwin Capture Modeler",
+        "descripcion": "Bentley (Itwin Capture Modeler)",
         "cantidad": 1.0,
         "unidad": "Unidad"
       }
     ],
     "fechas_clave": [
       {
+        "actividad": "Fecha y hora límite para la presentación de las propuestas",
+        "fecha_plazo": "Según cronograma en SECOP II"
+      },
+      {
+        "actividad": "Validez mínima de la oferta",
+        "fecha_plazo": "Tres (3) meses contados a partir de la fecha de cierre de la invitación"
+      },
+      {
         "actividad": "Plazo de ejecución del contrato",
-        "fecha_plazo": "Hasta el 30 de SEPTIEMBRE de 2026"
+        "fecha_plazo": "Hasta el 30 de SEPTIEMBRE del 2026"
       },
       {
-        "actividad": "Vigencia de la oferta",
-        "fecha_plazo": "Tres (3) meses contados a partir de la fecha de cierre"
+        "actividad": "Fecha de pago (único pago)",
+        "fecha_plazo": "PAC de NOVIEMBRE de 2026"
       },
       {
-        "actividad": "Fecha y hora límite para la presentación de propuestas",
-        "fecha_plazo": "Según cronograma del Proceso de Contratación"
+        "actividad": "Plazo mínimo para aclaraciones o subsanaciones de requisitos",
+        "fecha_plazo": "Un (1) día hábil"
+      }
+    ]
+  },
+  {
+    "id": "PROC-2026-002",
+    "estado_proceso": null,
+    "fecha_cierre": null,
+    "motivo_cierre": null,
+    "titulo_licitacion": "CONSULTORÍA ESPECIALIZADA PARA EL DISEÑO Y DESARROLLO DEL SISTEMA DE CLASIFICACIÓN BIM PARA EL MODO AÉREO",
+    "entidad_licitante": "Unidad Administrativa Especial de Aeronáutica Civil (Aerocivil)",
+    "cuantia_estimada_cop": 0.0,
+    "score_viabilidad_go_nogo": 95,
+    "resumen_ejecutivo": "La Unidad Administrativa Especial de Aeronáutica Civil (Aerocivil) ha emitido una Solicitud de Cotización para una consultoría especializada en el diseño y desarrollo de un Sistema de Clasificación BIM para el Modo Aéreo Colombiano. El objetivo es estructurar y normalizar la información técnica de la infraestructura aeronáutica y aeroportuaria, alineándose con estándares nacionales e internacionales como ISO 19650, ISO 12006, ISO 16739, ISO 23386 y ISO 23387. Este proyecto es fundamental para la transformación digital del sector de transporte en Colombia, buscando garantizar la interoperabilidad, trazabilidad y calidad de los datos a lo largo del ciclo de vida de los activos. La consultoría tendrá una duración de 6 meses y busca la entrega de ocho productos clave, desde un plan de trabajo hasta la implementación y capacitación del sistema. La cuantía estimada se establece en 0 COP ya que el documento es una solicitud de cotización para un estudio de mercado, no una licitación con un presupuesto definido.\\n\\nSe asigna un score de viabilidad de 95 a IAC S.A.S. debido a la excelente alineación de nuestra experiencia y certificaciones con los requisitos técnicos del proyecto. Contamos con certificaciones ISO 19650-1 y 19650-2, y vasta experiencia en implementación de soluciones CAD/BIM Bentley Systems, incluyendo un contrato específico con SATENA para el sector aeronáutico, que demuestra nuestra capacidad en el ámbito requerido. Nuestro equipo técnico certificado en Bentley OpenBuildings, SYNCHRO 4D, y CDE ProjectWise & iTwin Platform, junto con una sólida capacidad financiera (Índice de Liquidez RUP de 4.07, Endeudamiento RUP del 24%, y una Capacidad Máxima de Contratación de $38,500,000,000 COP), nos posiciona como un proponente altamente cualificado para esta consultoría. El hecho de que sea una solicitud de cotización para un estudio de mercado reduce los riesgos asociados a una licitación de mayor envergadura inicial.",
+    "requisitos": [
+      {
+        "id": "REQ-001",
+        "categoria": "Legal",
+        "descripcion": "Documento de Cotización Preliminar para la consultoría especializada.",
+        "estado": null,
+        "referencia_pliego": "Página 8, 13",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Debe estar firmada por el representante legal o gerente comercial de la empresa/entidad.",
+          "Debe ser remitida mediante la plataforma SECOP II o a los correos electrónicos michael.vivas@aerocivil.gov.co, edgar.marin@aerocivil.gov.co, veronica.botero@aerocivil.gov.co.",
+          "Debe ser presentada en PESOS, incluyendo IVA y demás impuestos o contribuciones.",
+          "Para cotizaciones en dólares, se deberá realizar la conversión a la TRM del día de recibo de la cotización.",
+          "Debe expresar una fecha de vigencia no inferior a 120 días a partir de su suscripción."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
       },
       {
-        "actividad": "Plazo para formular observaciones a la Invitación Pública e Informe de Evaluación",
-        "fecha_plazo": "Dentro del plazo indicado en el cronograma"
+        "id": "REQ-002",
+        "categoria": "Financiera",
+        "descripcion": "Propuesta Económica, Formato 7, para la discriminación de costos de la cotización.",
+        "estado": null,
+        "referencia_pliego": "Página 8, 13",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Debe tener en cuenta todos los gastos en los que se incurra por la suscripción, legalización y ejecución del contrato (impuestos, constitución de garantías, transporte, etc.).",
+          "La modalidad de Contrato 'Concurso de méritos' es sensible a descuentos, retenciones y pagos establecidos por ley."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-003",
+        "categoria": "Técnica",
+        "descripcion": "Sugerencias de experiencias a nivel nacional e internacional relacionadas con la consultoría propuesta.",
+        "estado": null,
+        "referencia_pliego": "Página 13",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-004",
+        "categoria": "Técnica",
+        "descripcion": "Plan de Trabajo, Diagnóstico y Estado del Arte Internacional para la Consultoría.",
+        "estado": null,
+        "referencia_pliego": "Página 9, PRODUCTO 1",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Presentar metodología general, cronograma detallado, estructura del equipo, mecanismos de seguimiento y estrategias de aseguramiento de calidad.",
+          "Incluir un diagnóstico del estado actual del marco normativo, institucional y técnico que rige la aplicación de BIM en el sector aeronáutico y aeroportuario en Colombia.",
+          "Realizar un análisis comparativo de los principales sistemas de clasificación internacional, destacando sus fortalezas, limitaciones y potencial de integración."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-005",
+        "categoria": "Técnica",
+        "descripcion": "Diseño Conceptual y Estructura Jerárquica del Sistema de Clasificación BIM para el Modo Aéreo.",
+        "estado": null,
+        "referencia_pliego": "Página 9, PRODUCTO 2",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Definir el modelo conceptual, los principios de estructuración y los niveles jerárquicos del sistema.",
+          "Detallar la lógica de organización de los activos aeroportuarios y aeronáuticos en categorías, sistemas, subsistemas, componentes y elementos, estableciendo las relaciones entre ellos.",
+          "Incluir la propuesta de estructura jerárquica preliminar, alineada con la norma ISO 12006-2.",
+          "Definir las primeras reglas de nomenclatura, versionado y codificación alfanumérica que permitan el crecimiento y actualización del sistema."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-006",
+        "categoria": "Técnica",
+        "descripcion": "Diccionario de Datos BIM y Catálogo de Propiedades.",
+        "estado": null,
+        "referencia_pliego": "Página 9-10, PRODUCTO 3",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Definir atributos, tipos de datos, unidades de medida, valores posibles, relaciones semánticas y cardinalidades aplicables a cada clase o elemento de la taxonomía.",
+          "Estructurarse conforme a las normas NTC-ISO 23386 y NTC-ISO 23387.",
+          "Incluir un catálogo de propiedades BIM aplicable a los activos aeronáuticos y aeroportuarios, especificando campos obligatorios y opcionales, su nivel de información necesaria (LOIN) y la relación entre atributos y fases del ciclo de vida."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-007",
+        "categoria": "Técnica",
+        "descripcion": "Reglas de Codificación y Nomenclatura del Sistema de Clasificación BIM.",
+        "estado": null,
+        "referencia_pliego": "Página 10, PRODUCTO 4",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Establecer las reglas alfanuméricas que definan la identificación única de cada clase, subsistema y componente, siguiendo los principios de coherencia, escalabilidad y compatibilidad.",
+          "Elaborar tablas de correspondencia entre el sistema nacional propuesto y los sistemas internacionales de clasificación (Uniclass, OmniClass, etc.).",
+          "Identificar y documentar los ámbitos en los cuales dicho sistema resulte insuficiente o requiera ser particularizado si se adopta como base un sistema internacional."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-008",
+        "categoria": "Técnica",
+        "descripcion": "Especificaciones de Intercambio de Información y Plantillas OpenBIM.",
+        "estado": null,
+        "referencia_pliego": "Página 10-11, PRODUCTO 5",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Definir los Requerimientos de Información del Empleador (EIR) y los Requerimientos de Información de Activos (AIR) de acuerdo con la NTC-ISO19650.",
+          "Incluir la definición de plantillas de intercambio de datos, BCF, la configuración de vistas IFC (Model View Definitions – MVD) y la descripción de los procesos de entrega de información.",
+          "Establecer los lineamientos técnicos para la integración del sistema de clasificación con los Entornos Comunes de Datos (CDE) institucionales y con los sistemas de gestión de mantenimiento y operación.",
+          "Desarrollar la plantilla o mecanismo que permita incorporar directamente el sistema de clasificación en los softwares de diseño utilizados para el modo aéreo, con el fin de facilitar la asociación de los elementos a los costos."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-009",
+        "categoria": "Técnica",
+        "descripcion": "Plan para el Piloto de Validación e Interoperabilidad del Sistema de Clasificación BIM.",
+        "estado": null,
+        "referencia_pliego": "Página 11, PRODUCTO 6",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Poner a prueba el sistema de clasificación en un caso real de aplicación sobre un activo o conjunto representativo de infraestructuras aeronáuticas o aeroportuarias.",
+          "Comprobar la funcionalidad del sistema, la aplicación del diccionario de datos, las reglas de codificación y la precisión en la estimación de costos.",
+          "Generar o adaptar modelos BIM, realizar exportaciones IFC, COBie y BCF para validar la interoperabilidad.",
+          "Documentar los hallazgos, observaciones, limitaciones y lecciones aprendidas, proponiendo ajustes al sistema y recomendaciones."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-010",
+        "categoria": "Técnica",
+        "descripcion": "Manual Técnico y Operativo del Sistema de Clasificación BIM para el Modo Aéreo.",
+        "estado": null,
+        "referencia_pliego": "Página 12, PRODUCTO 7",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Consolidar toda la documentación técnica, metodológica y procedimental del sistema.",
+          "Describir de manera integral la estructura jerárquica, el diccionario de datos, las reglas de codificación, las especificaciones openBIM y las directrices de uso y aplicación.",
+          "Incluir los procedimientos de gobernanza, los roles y responsabilidades de las entidades participantes, los mecanismos de actualización, control de versiones y gestión de cambios, así como las buenas prácticas para la aplicación del sistema."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      },
+      {
+        "id": "REQ-011",
+        "categoria": "Técnica",
+        "descripcion": "Plan de Implementación, Capacitación y Transferencia de Conocimiento.",
+        "estado": null,
+        "referencia_pliego": "Página 12, PRODUCTO 8",
+        "observacion_rag": null,
+        "completado": false,
+        "subtareas": [
+          "Establecer la estrategia para la adopción institucional y la sostenibilidad del sistema, contemplando fases, acciones, cronogramas, requerimientos técnicos, mecanismos de actualización y recursos.",
+          "Incluir un programa de capacitación dirigido a funcionarios de la entidad, con elaboración de materiales pedagógicos, guías de usuario, presentaciones y recursos audiovisuales.",
+          "Realizar al menos dos talleres de transferencia técnica.",
+          "Definir el mecanismo para la publicación del sistema en la página web institucional, garantizando su adecuada organización, accesibilidad y actualización."
+        ],
+        "documento_adjunto": null,
+        "nombre_documento": null,
+        "validacion_ia_estado": null,
+        "validacion_ia_observaciones": null
+      }
+    ],
+    "carta_observaciones_markdown": "Bogotá D.C., 06 de agosto de 2026\\n\\n**Señores:**\\n**UNIDAD ADMINISTRATIVA ESPECIAL DE AERONÁUTICA CIVIL (AEROCIVIL)**\\n**Asunto: Observaciones a la Solicitud de Cotización “CONSULTORÍA ESPECIALIZADA PARA EL DISEÑO Y DESARROLLO DEL SISTEMA DE CLASIFICACIÓN BIM PARA EL MODO AÉREO”**\\n\\nRespetados señores de la Aerocivil,\\n\\nReciban un cordial saludo. Hemos revisado detalladamente la Solicitud de Cotización para la \"Consultoría Especializada para el Diseño y Desarrollo del Sistema de Clasificación BIM para el Modo Aéreo\" y, reconociendo el interés y la relevancia de este proyecto para el sector, nos permitimos presentar las siguientes observaciones, con el ánimo de contribuir a la claridad y transparencia del proceso:\\n\\n1.  **Inconsistencia en la Fecha Límite de Recepción de Cotizaciones:** Se ha identificado una discrepancia en la fecha límite para la entrega de cotizaciones. En la Sección 4, se menciona \"Los cotizantes tendrán plazo hasta el **24 DE MARZO DE 2026**\" (Página 8), mientras que en la Sección 6, se indica \"a más tardar el día **25 de marzo de 2026**\" (Página 13). Solicitamos respetuosamente que se aclare cuál de las dos fechas es la definitiva para evitar confusiones entre los proponentes.\\n\\n2.  **Ausencia de Cuantía Estimada para la Consultoría:** El documento establece que esta solicitud de cotización \"servirá de base para la elaboración de un estudio de mercado\" (Página 8). Sin embargo, no se especifica una cuantía estimada o un rango presupuestal para la consultoría objeto de la cotización. Contar con una referencia de valor permitiría a los interesados estructurar una propuesta económica más ajustada a las expectativas de la entidad y a la magnitud del proyecto.\\n\\n3.  **Definición de Requisitos Habilitantes para la Presente Cotización:** A pesar de la detallada descripción de los productos a entregar en la consultoría, la Solicitud no detalla explícitamente los requisitos técnicos, legales y financieros que los proponentes deben cumplir o acreditar *para la presentación de esta cotización preliminar*, más allá de la propuesta económica en el Formato 7 y las \"sugerencias de experiencias\". Una definición clara de estos criterios facilitaría la participación de oferentes cualificados y aseguraría una evaluación más objetiva en esta etapa inicial.\\n\\nAgradecemos de antemano la atención prestada a estas observaciones, las cuales esperamos que contribuyan a un proceso de contratación aún más robusto y equitativo.\\n\\nAtentamente,\\n\\n[Nombre del Representante Legal/Gerente Comercial de IAC S.A.S.]\\n[Cargo]\\n**INGENIERÍA ASISTIDA POR COMPUTADOR S.A.S.**\\nNIT: 811.004.721-2",
+    "productos_servicios_a_cotizar": [
+      {
+        "nombre": "Plan de Trabajo, Diagnóstico y Estado del Arte Internacional",
+        "descripcion": "Elaboración de la metodología general, cronograma, estructura del equipo, mecanismos de seguimiento, estrategias de aseguramiento de calidad, diagnóstico del marco normativo/institucional/técnico BIM en Colombia y análisis comparativo de sistemas internacionales de clasificación.",
+        "cantidad": 1.0,
+        "unidad": "UND"
+      },
+      {
+        "nombre": "Diseño Conceptual y Estructura Jerárquica del Sistema",
+        "descripcion": "Definición del modelo conceptual, principios de estructuración y niveles jerárquicos del sistema de clasificación BIM para el Modo Aéreo, alineado con ISO 12006-2, incluyendo reglas preliminares de nomenclatura, versionado y codificación.",
+        "cantidad": 1.0,
+        "unidad": "UND"
+      },
+      {
+        "nombre": "Diccionario de Datos BIM y Catálogo de Propiedades",
+        "descripcion": "Definición de atributos, tipos de datos, unidades de medida, valores posibles, relaciones semánticas y cardinalidades conforme a NTC-ISO 23386 y NTC-ISO 23387, con un catálogo de propiedades BIM para activos aeronáuticos y aeroportuarios.",
+        "cantidad": 1.0,
+        "unidad": "UND"
+      },
+      {
+        "nombre": "Reglas de Codificación y Nomenclatura",
+        "descripcion": "Establecimiento de reglas alfanuméricas para la identificación única de clases, subsistemas y componentes, incluyendo tablas de correspondencia con sistemas internacionales y documentación de particularizaciones nacionales.",
+        "cantidad": 1.0,
+        "unidad": "UND"
+      },
+      {
+        "nombre": "Especificaciones de Intercambio de Información y Plantillas OpenBIM",
+        "descripcion": "Desarrollo de EIR y AIR según NTC-ISO 19650, definición de plantillas de intercambio de datos (BCF), configuración de vistas IFC (MVD), descripción de procesos de entrega de información y lineamientos para integración con CDE y softwares de diseño.",
+        "cantidad": 1.0,
+        "unidad": "UND"
+      },
+      {
+        "nombre": "Piloto de Validación e Interoperabilidad",
+        "descripcion": "Implementación de un piloto sobre un activo o conjunto representativo de infraestructuras aeronáuticas/aeroportuarias para validar la funcionalidad del sistema, aplicación del diccionario de datos, reglas de codificación y precisión en la estimación de costos, incluyendo exportaciones IFC/COBie/BCF.",
+        "cantidad": 1.0,
+        "unidad": "UND"
+      },
+      {
+        "nombre": "Manual Técnico y Operativo del Sistema",
+        "descripcion": "Consolidación de toda la documentación técnica, metodológica y procedimental del sistema, incluyendo estructura jerárquica, diccionario de datos, reglas de codificación, especificaciones openBIM, directrices de uso, gobernanza, roles, responsabilidades y mecanismos de actualización.",
+        "cantidad": 1.0,
+        "unidad": "UND"
+      },
+      {
+        "nombre": "Plan de Implementación, Capacitación y Transferencia de Conocimiento",
+        "descripcion": "Diseño de una estrategia para la adopción institucional y sostenibilidad del sistema, incluyendo un programa de capacitación para funcionarios, elaboración de materiales pedagógicos y realización de talleres, así como la definición del mecanismo de publicación web.",
+        "cantidad": 1.0,
+        "unidad": "UND"
+      }
+    ],
+    "fechas_clave": [
+      {
+        "actividad": "Fecha de expedición de la solicitud de cotización",
+        "fecha_plazo": "25 de febrero de 2026"
+      },
+      {
+        "actividad": "Plazo para envío de expresiones de interés",
+        "fecha_plazo": "25 de marzo de 2026"
+      },
+      {
+        "actividad": "Plazo para entrega de cotizaciones",
+        "fecha_plazo": "25 de marzo de 2026"
+      },
+      {
+        "actividad": "Duración de la consultoría",
+        "fecha_plazo": "6 meses calendario contados a partir de la fecha de firma del orden de inicio del Contrato"
+      },
+      {
+        "actividad": "Vigencia requerida para la cotización",
+        "fecha_plazo": "no inferior a 120 días a partir de la fecha de suscripción"
       }
     ]
   }

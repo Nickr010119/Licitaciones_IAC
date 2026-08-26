@@ -21,6 +21,7 @@ interface ComplianceMatrixProps {
 
 export default function ComplianceMatrix({ processId, requisitos }: ComplianceMatrixProps) {
   const [selectedCategory, setSelectedCategory] = useState<string>('Todas');
+  const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
 
   const categories = ['Todas', 'Técnica', 'Legal', 'Financiera'];
 
@@ -71,7 +72,7 @@ export default function ComplianceMatrix({ processId, requisitos }: ComplianceMa
             </div>
             {requisitos.some(r => r.documento_adjunto) && (
               <a 
-                href={`http://localhost:8000/api/procesos/${processId}/descargar-documentos`}
+                href={`${apiUrl}/api/procesos/${processId}/descargar-documentos`}
                 download
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold bg-brand-accent text-white hover:bg-brand-accent/90 transition-all shadow-[0_0_15px_rgba(206,255,26,0.3)] hover:shadow-[0_0_25px_rgba(206,255,26,0.5)] shrink-0 self-start sm:self-center"
               >
@@ -129,7 +130,7 @@ export default function ComplianceMatrix({ processId, requisitos }: ComplianceMa
                 <td className="py-4 px-4 whitespace-nowrap">
                   {item.documento_adjunto ? (
                     <a 
-                      href={`http://localhost:8000${item.documento_adjunto}`} 
+                      href={`${apiUrl}${item.documento_adjunto}`} 
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-900/40 text-emerald-400 border border-emerald-800/50 hover:bg-emerald-800/60 transition-colors"

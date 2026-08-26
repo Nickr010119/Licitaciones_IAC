@@ -1,9 +1,16 @@
 import os
+import sys
 import json
 import logging
 from typing import Optional
 from datetime import datetime
+from pathlib import Path
 from dotenv import load_dotenv
+
+# Garantizar que la carpeta raíz 'backend' esté en sys.path para que schemas y pdf_to_markdown sean localizados
+BACKEND_DIR = Path(__file__).resolve().parent.parent
+if str(BACKEND_DIR) not in sys.path:
+    sys.path.insert(0, str(BACKEND_DIR))
 
 from google import genai
 from google.genai import types
@@ -13,10 +20,13 @@ from fastapi import HTTPException
 from schemas import AnalisisLicitacionResponse, ChatPreguntaRequest, ChatRespuestaResponse
 from services.rag_service import RAGService
 
-load_dotenv()
+from pdf_to_markdown import convert_pdf_bytes_to_markdown
 
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
-USE_MOCK_DATA = os.getenv("USE_MOCK_DATA", "false").lower() == "true"
+def get_env_config():
+    load_dotenv(override=True)
+    api_key = os.getenv("GEMINI_API_KEY", "").strip()
+    use_mock = os.getenv("USE_MOCK_DATA", "false").lower() == "true"
+    return api_key, use_mock
 
 def unwrap_gemini_json(data: dict) -> dict:
     """Desempaqueta de forma robusta cualquier envoltorio JSON devuelto por Gemini AI."""
@@ -38,16 +48,61 @@ class GeminiAnalyzerService:
     @classmethod
     async def analyze_pliego_multimodal(cls, document_bytes_list: list[tuple[bytes, str, str]], filename: str, display_title: str) -> AnalisisLicitacionResponse:
         """Invoca Gemini 2.5 Flash API enviando directamente los documentos crudos (ej. PDF) para análisis multimodal (visión/texto)."""
-        if not GEMINI_API_KEY:
-            raise HTTPException(
-                status_code=500,
-                detail="La clave de API GEMINI_API_KEY no está configurada en las variables de entorno (.env) del backend."
+        api_key, use_mock = get_env_config()
+
+        if not api_key or use_mock:
+            logging.warning("GEMINI_API_KEY no configurada o USE_MOCK_DATA activado. Usando respuesta mock para análisis de pliego.")
+            return AnalisisLicitacionResponse(
+                id="PROC-2026-MOCK",
+                titulo_licitacion=display_title or "LICITACIÓN DE PRUEBA Y DEMOSTRACIÓN - IAC S.A.S.",
+                entidad_licitante="EMPRESA DE DESARROLLO URBANO (EDU)",
+                cuantia_estimada_cop=450000000.0,
+                score_viabilidad_go_nogo=88,
+                resumen_ejecutivo="Proceso licitatorio para implementación de servicios de modelado BIM y consultoría en infraestructura. IAC S.A.S. cumple con la totalidad de los indicadores de capacidad financiera y experiencia acreditada.",
+                requisitos=[
+                    {
+                        "id": "REQ-001",
+                        "categoria": "Legal",
+                        "descripcion": "Certificado de Existencia y Representación Legal",
+                        "subtareas": ["Vigencia no mayor a 30 días", "Firmado por representante legal"],
+                        "referencia_pliego": "Sección 3.1, pág. 12",
+                        "completado": False
+                    },
+                    {
+                        "id": "REQ-002",
+                        "categoria": "Técnica",
+                        "descripcion": "Certificados de Experiencia en Proyectos BIM ISO 19650",
+                        "subtareas": ["Acreditar mínimo 2 contratos ejecutados"],
+                        "referencia_pliego": "Sección 4.2, pág. 25",
+                        "completado": False
+                    },
+                    {
+                        "id": "REQ-003",
+                        "categoria": "Financiera",
+                        "descripcion": "Estados Financieros Auditados 2025",
+                        "subtareas": ["Índice de liquidez mayor o igual a 1.5"],
+                        "referencia_pliego": "Sección 3.5, pág. 18",
+                        "completado": False
+                    }
+                ],
+                productos_servicios_a_cotizar=[
+                    {
+                        "nombre": "Modelado BIM Coordinación de Especialidades",
+                        "descripcion": "Modelado 3D de estructura e instalaciones MEP según NTC-ISO 19650",
+                        "cantidad": 1.0,
+                        "unidad": "Global"
+                    }
+                ],
+                fechas_clave=[
+                    {"actividad": "Cierre de recepción de ofertas", "fecha_plazo": "2026-08-30"}
+                ],
+                carta_observaciones_markdown="# CARTA DE OBSERVACIONES\n\n**A:** Empresa de Desarrollo Urbano\n\nSolicitamos aclaración sobre los formatos de entrega BIM."
             )
 
         rag_context = RAGService.get_all_rag_context()
 
         try:
-            client = genai.Client(api_key=GEMINI_API_KEY)
+            client = genai.Client(api_key=api_key)
             
             current_date = datetime.now().strftime("%Y-%m-%d")
             
@@ -105,6 +160,13 @@ CONTEXTO RAG CORPORATIVO (SOLO PARA SCORE Y CARTA):
 
             contents = []
             for doc_bytes, doc_name, mime_type in document_bytes_list:
+                if mime_type == "application/pdf" or doc_name.lower().endswith(".pdf"):
+                    try:
+                        extracted_md = convert_pdf_bytes_to_markdown(doc_bytes, doc_name)
+                        if extracted_md and len(extracted_md.strip()) > 20:
+                            contents.append(f"--- CONTENIDO EXTRAÍDO EN MARKDOWN DE {doc_name} ---\n{extracted_md}\n--- FIN CONTENIDO EXTRAÍDO ---")
+                    except Exception as pdf_err:
+                        logging.warning(f"No se pudo extraer texto Markdown del PDF {doc_name}: {pdf_err}")
                 contents.append(types.Part.from_bytes(data=doc_bytes, mime_type=mime_type))
             
             contents.append(prompt_text)
@@ -184,9 +246,10 @@ INSTRUCCIONES DE RESPUESTA:
 3. Si preguntan por viabilidad o cumplimiento, usa los datos exactos del análisis.
 """
 
-        if GEMINI_API_KEY and not USE_MOCK_DATA:
+        api_key, use_mock = get_env_config()
+        if api_key and not use_mock:
             try:
-                client = genai.Client(api_key=GEMINI_API_KEY)
+                client = genai.Client(api_key=api_key)
                 response = client.models.generate_content(
                     model='gemini-2.5-flash',
                     contents=prompt
@@ -224,10 +287,11 @@ INSTRUCCIONES DE RESPUESTA:
         """
         Valida un documento adjunto contra las condiciones de un requisito específico.
         """
-        if not GEMINI_API_KEY:
+        api_key, _ = get_env_config()
+        if not api_key:
             return {"cumple": False, "observaciones": "API Key de Gemini no configurada."}
 
-        client = genai.Client(api_key=GEMINI_API_KEY)
+        client = genai.Client(api_key=api_key)
         
         desc = requisito.get("descripcion", "")
         subtareas = "\n".join([f"- {s}" for s in requisito.get("subtareas", [])])
